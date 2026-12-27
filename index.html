@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Chroma Arte | crochê feito à mão</title>
-<meta name="claude:search" content="Vitrine da Chroma Arte, lojinha de crochê feito à mão. Mostra bichinhos, chaveiros, bolsas, peças para casa e quadros com fotos que ampliam e filtros, apresenta com desenhos as outras técnicas (tricô, macramê, ponto cruz, pintura e cerâmica), explica como encomendar e monta o pedido para o WhatsApp. Visual creme e verde.">
+<meta name="claude:search" content="Vitrine da Chroma Arte, lojinha de crochê feito à mão. Mostra bichinhos, chaveiros, bolsas, peças para casa e quadros com fotos que ampliam e filtros, apresenta com fotos ilustrativas as outras técnicas (tricô, macramê, ponto cruz, pintura e cerâmica), explica como encomendar e monta o pedido para o WhatsApp. Visual creme e verde.">
 <meta name="description" content="Crochê, tricô, macramê, ponto cruz e quadros feitos à mão. Escolha a peça ou conte sua ideia e encomende pelo WhatsApp.">
 <link rel="canonical" href="https://chromaarte.github.io/">
 <meta property="og:type" content="website">
@@ -77,7 +77,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 
 .tec{display:grid;gap:28px 20px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px}
 .tec article{display:flex;flex-direction:column;gap:6px}
-.tec img{border-radius:24px}
+.tec .ilus{position:relative}.tec img{display:block;width:100%;height:auto;border-radius:24px}.ilus span{position:absolute;left:10px;bottom:10px;background:rgba(35,40,15,.86);color:#fff;font-size:13px;font-weight:700;line-height:1.2;padding:6px 11px;border-radius:20px}.nota a{color:inherit}
 .tec p{font-size:16px;line-height:1.45}
 .tec .btn{margin-top:auto;align-self:start}
 .nota{margin-top:20px;font-size:15px}
@@ -181,14 +181,14 @@ dialog #fechar{margin-left:auto}
 <h2>Tudo que a Chroma faz</h2>
 <p>O crochê é só o começo. Conte sua ideia e a peça é feita sob encomenda.</p>
 <div class="tec">
-<article data-p=""><img src="imagens/tecnicas/croche.svg" width="600" height="600" loading="lazy" alt="Desenho de crochê"><h3>Crochê</h3><p>Bichinhos, chaveiros, bolsas e peças para a casa.</p><a class="btn claro" href="#pecas">Ver peças</a></article>
-<article data-p="uma peça de tricô"><img src="imagens/tecnicas/trico.svg" width="600" height="600" loading="lazy" alt="Desenho de tricô"><h3>Tricô</h3><p>Ideias: gorro, cachecol, manta.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
-<article data-p="uma peça de macramê"><img src="imagens/tecnicas/macrame.svg" width="600" height="600" loading="lazy" alt="Desenho de macramê"><h3>Macramê</h3><p>Ideias: painel de parede, suporte de planta.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
-<article data-p="uma peça em ponto cruz"><img src="imagens/tecnicas/ponto-cruz.svg" width="600" height="600" loading="lazy" alt="Desenho de ponto cruz"><h3>Ponto cruz</h3><p>Ideias: nome, data especial, desenho no bastidor.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
-<article data-p="um quadro"><img src="imagens/tecnicas/pintura.svg" width="600" height="600" loading="lazy" alt="Desenho de quadros e pinturas"><h3>Quadros e pinturas</h3><p>Conte o tema, as cores e o tamanho que imagina.</p><a class="btn claro" href="#pecas" data-ver="quadro">Ver quadros</a></article>
-<article data-p="uma peça de cerâmica"><img src="imagens/tecnicas/ceramica.svg" width="600" height="600" loading="lazy" alt="Desenho de cerâmica"><h3>Cerâmica</h3><p>Ainda em aprendizado. Se quiser uma peça, chame para combinar.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
+<article data-p=""><div class="ilus"><img src="imagens/tecnicas/croche.jpg" width="700" height="700" loading="lazy" alt="Peça redonda de crochê cinza da Chroma"></div><h3>Crochê</h3><p>Bichinhos, chaveiros, bolsas e peças para a casa.</p><a class="btn claro" href="#pecas">Ver peças</a></article>
+<article data-p="uma peça de tricô"><div class="ilus"><img src="imagens/tecnicas/trico.jpg" width="700" height="700" loading="lazy" alt="Tricô laranja em agulhas"><span>Foto ilustrativa</span></div><h3>Tricô</h3><p>Ideias: gorro, cachecol, manta.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
+<article data-p="uma peça de macramê"><div class="ilus"><img src="imagens/tecnicas/macrame.jpg" width="700" height="700" loading="lazy" alt="Painel de macramê em galho de madeira"><span>Foto ilustrativa</span></div><h3>Macramê</h3><p>Ideias: painel de parede, suporte de planta.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
+<article data-p="uma peça em ponto cruz"><div class="ilus"><img src="imagens/tecnicas/ponto-cruz.jpg" width="700" height="700" loading="lazy" alt="Bordado amarelo em ponto cruz com agulha"><span>Foto ilustrativa</span></div><h3>Ponto cruz</h3><p>Ideias: nome, data especial, desenho no bastidor.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
+<article data-p="um quadro"><div class="ilus"><img src="imagens/tecnicas/pintura.jpg" width="700" height="700" loading="lazy" alt="Quadro da Chroma com uma mão azul segurando flores"></div><h3>Quadros e pinturas</h3><p>Conte o tema, as cores e o tamanho que imagina.</p><a class="btn claro" href="#pecas" data-ver="quadro">Ver quadros</a></article>
+<article data-p="uma peça de cerâmica"><div class="ilus"><img src="imagens/tecnicas/ceramica.jpg" width="700" height="700" loading="lazy" alt="Três vasos de cerâmica bege"><span>Foto ilustrativa</span></div><h3>Cerâmica</h3><p>Ainda em aprendizado. Se quiser uma peça, chame para combinar.</p><a class="btn pedir" href="https://wa.me/5527992731661">Pedir</a></article>
 </div>
-<p class="nota">As imagens desta parte são desenhos, não fotos das peças.</p>
+<p class="nota">As fotos com o selo "Foto ilustrativa" mostram a técnica e não são peças da Chroma. Imagens: <a href="https://unsplash.com/photos/bX5AIwxPTUs">Yuliia Pakhomova</a>, <a href="https://unsplash.com/photos/JO5Y80Fajjo">Ceyda Çiftci</a>, <a href="https://unsplash.com/photos/uJ4twg_-7gA">Court</a> e <a href="https://unsplash.com/photos/N5mE5dJotiA">Yana Hurska</a>, no Unsplash.</p>
 </section>
 
 <section id="encomendar"><h2>Como encomendar</h2>
@@ -218,7 +218,7 @@ dialog #fechar{margin-left:auto}
 <details><summary>Como cuidar da minha peça?</summary><p>Para sujeirinhas, use um pano levemente úmido com sabão neutro. Se precisar lavar, lave à mão em água fria, sem esfregar nem torcer. Aperte com uma toalha para tirar a água e deixe secar bem, deitada e à sombra. Evite deixar no sol, que desbota as cores.</p></details>
 </section>
 
-<footer><p>Acompanhe as novidades no Instagram: <a href="https://www.instagram.com/chroma.arte_" target="_blank" rel="noopener">@chroma.arte_</a></p><p>WhatsApp: <a class="pedir" href="https://wa.me/5527992731661">(27) 99273-1661</a></p><p class="direitos">© 2026 Chroma Arte. Todos os direitos reservados.<br>As fotos e os textos deste site não podem ser usados sem autorização.</p></footer>
+<footer><p>Acompanhe as novidades no Instagram: <a href="https://www.instagram.com/chroma.arte_" target="_blank" rel="noopener">@chroma.arte_</a></p><p>WhatsApp: <a class="pedir" href="https://wa.me/5527992731661">(27) 99273-1661</a></p><p class="direitos">© 2026 Chroma Arte. Todos os direitos reservados.<br>As fotos das peças da Chroma e os textos deste site não podem ser usados sem autorização.</p></footer>
 </main>
 
 <a class="btn pedir zap" href="https://wa.me/5527992731661" aria-label="Chamar no WhatsApp"><span>Chamar no </span>WhatsApp</a>
