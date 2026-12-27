@@ -8,7 +8,7 @@ Site da lojinha de crochê Chroma Arte: https://chromaarte.github.io/
 - `imagens/tecnicas/`: desenhos da parte "Tudo que a Chroma faz"
 - `imagens/mini/`: miniaturas de 160x160, com o mesmo nome da foto grande
 
-Cada peça é um `<article>` dentro de `.grid`: `data-c` é a categoria do filtro (`bichinho`, `chaveiro` ou `bolsa`) e `data-p` é o nome usado na mensagem do WhatsApp.
+Cada peça é um `<article>` dentro de `.grid`: `data-c` é a categoria do filtro (`bichinho`, `chaveiro`, `bolsa`, `casa` ou `quadro`) e `data-p` é o nome usado na mensagem do WhatsApp.
 
 ## Direitos
 
