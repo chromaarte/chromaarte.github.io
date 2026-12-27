@@ -111,7 +111,7 @@ dialog #fechar{margin-left:auto}
 <section class="hero">
 <div><h1>Chroma</h1><p class="lema">Um universo onde a criatividade ganha cor.</p><p><strong>Cada criação, uma nova expressão <span style="white-space:nowrap">🐸✨</span></strong></p><p>Crochê feito com carinho e um olhar único sobre o mundo.</p>
 <div class="acoes"><a class="btn" href="#pecas">Ver as peças</a><a class="btn claro" href="#pedido">Montar meu pedido</a></div></div>
-<img src="imagens/sapinhos.jpg" width="760" height="657" alt="Casal de sapinhos de crochê numa toalha xadrez" fetchpriority="high">
+<img src="imagens/sapinhos.jpg" srcset="imagens/sapinhos.jpg 760w, imagens/grande/sapinhos.jpg 1349w" sizes="(max-width:600px) 100vw, 520px" width="760" height="657" alt="Casal de sapinhos de crochê numa toalha xadrez" fetchpriority="high">
 </section>
 
 <section id="pecas">
@@ -120,27 +120,27 @@ dialog #fechar{margin-left:auto}
 <div class="grid">
 
 <article data-c="bichinho" data-p="o casal de sapinhos">
-<button type="button" class="foto"><img src="imagens/sapinhos.jpg" width="760" height="657" loading="lazy" alt="Casal de sapinhos" style="object-position:100% 50%"></button>
+<button type="button" class="foto" data-g="imagens/grande/sapinhos.jpg"><img src="imagens/sapinhos.jpg" width="760" height="657" loading="lazy" alt="Casal de sapinhos" style="object-position:100% 50%"></button>
 <h3>Casal de sapinhos</h3><p>Dois sapos de pernas compridas, um verde-claro e um verde-escuro.</p><p class="preco">Preço sob consulta</p><a class="btn pedir" href="https://wa.me/5527992731661">Fazer pedido</a></article>
 
 <article data-c="bichinho" data-p="a gatinha preta">
-<button type="button" class="foto"><img src="imagens/gatinha-preta.jpg" width="760" height="760" loading="lazy" alt="Gatinha preta"></button>
+<button type="button" class="foto" data-g="imagens/grande/gatinha-preta.jpg"><img src="imagens/gatinha-preta.jpg" width="760" height="760" loading="lazy" alt="Gatinha preta"></button>
 <h3>Gatinha preta</h3><p>Com laço rosa e guizo dourado.</p><p class="preco">Preço sob consulta</p><a class="btn pedir" href="https://wa.me/5527992731661">Fazer pedido</a></article>
 
 <article data-c="bolsa" data-p="a bolsa flor vermelha">
-<button type="button" class="foto"><img src="imagens/bolsa.jpg" width="675" height="900" loading="lazy" alt="Bolsa em formato de flor vermelha"></button>
+<button type="button" class="foto" data-g="imagens/grande/bolsa.jpg"><img src="imagens/bolsa.jpg" width="675" height="900" loading="lazy" alt="Bolsa em formato de flor vermelha"></button>
 <h3>Bolsa flor vermelha</h3><p>Pétalas em relevo e alças douradas.</p><p class="preco">Preço sob consulta</p><a class="btn pedir" href="https://wa.me/5527992731661">Fazer pedido</a></article>
 
 <article data-c="bolsa" data-p="a capa para tablet com flores">
-<button type="button" class="foto"><img src="imagens/capa-tablet.jpg" width="760" height="760" loading="lazy" alt="Capa para tablet com flores"></button>
+<button type="button" class="foto" data-g="imagens/grande/capa-tablet.jpg"><img src="imagens/capa-tablet.jpg" width="760" height="760" loading="lazy" alt="Capa para tablet com flores"></button>
 <h3>Capa para tablet com flores</h3><p>Flores aplicadas e fecho com botão de madeira.</p><p class="preco">Preço sob consulta</p><a class="btn pedir" href="https://wa.me/5527992731661">Fazer pedido</a></article>
 
 <article data-c="chaveiro" data-p="o chaveiro capivara">
-<button type="button" class="foto"><img src="imagens/chaveiro-capivara.jpg" width="760" height="760" loading="lazy" alt="Chaveiro capivara"></button>
+<button type="button" class="foto" data-g="imagens/grande/chaveiro-capivara.jpg"><img src="imagens/chaveiro-capivara.jpg" width="760" height="760" loading="lazy" alt="Chaveiro capivara"></button>
 <h3>Chaveiro capivara</h3><p>Capivarinha de mochila, pra levar junto.</p><p class="preco">Preço sob consulta</p><a class="btn pedir" href="https://wa.me/5527992731661">Fazer pedido</a></article>
 
 <article data-c="chaveiro" data-p="os chaveiros de sapinhos">
-<button type="button" class="foto"><img src="imagens/chaveiro-sapinhos.jpg" width="760" height="760" loading="lazy" alt="Chaveiros de sapinhos"></button>
+<button type="button" class="foto" data-g="imagens/grande/chaveiro-sapinhos.jpg"><img src="imagens/chaveiro-sapinhos.jpg" width="760" height="760" loading="lazy" alt="Chaveiros de sapinhos"></button>
 <h3>Chaveiros de sapinhos</h3><p>Uma dupla abraçada em dois tons de verde.</p><p class="preco">Preço sob consulta</p><a class="btn pedir" href="https://wa.me/5527992731661">Fazer pedido</a></article>
 
 <article data-c="bichinho" data-p="a capivara com mochila de tartaruga">
@@ -230,7 +230,7 @@ artigos.forEach(a => {
   };
   minis.forEach((m, i) => m.onclick = () => escolher(i));
   foto.onclick = () => {
-    fotos = minis.length ? minis.map(grande) : [img.getAttribute('src')];
+    fotos = minis.length ? minis.map(grande) : [foto.dataset.g];
     trocar = minis.length ? escolher : null;
     $('z-img').alt = $('z-nome').textContent = nome;
     $('antes').hidden = $('depois').hidden = fotos.length < 2;
