@@ -1,6 +1,6 @@
 # Chroma Arte
 
-Site da lojinha de crochê Chroma Arte: https://jossueraphael.github.io/chroma-arte/
+Site da lojinha de crochê Chroma Arte: https://chromaarte.github.io/
 
 - `index.html`: página inteira (HTML, CSS e JavaScript)
 - `imagens/`: fotos das peças, ícone e `compartilhar.jpg` (a foto que aparece ao mandar o link)
